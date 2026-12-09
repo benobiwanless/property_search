@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Disney Family Compound Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>🏡 Disney Family Compound Search</h1>
+      <p>1+ acre • ≤ $1,000,000 • multi-generational / guest-house candidates • ~60 minutes from Walt Disney World</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="summary">
+      <div><strong id="count">0</strong><span>Homes</span></div>
+      <div><strong id="newCount">0</strong><span>New in last 7 days</span></div>
+      <div><strong id="verifiedCount">0</strong><span>Guest house verified</span></div>
+      <div><strong id="lastUpdated">—</strong><span>Last search</span></div>
+    </section>
+
+    <section class="controls">
+      <input id="search" type="search" placeholder="Search address, city, notes…">
+      <select id="statusFilter">
+        <option value="all">All matches</option>
+        <option value="verified">Guest house verified</option>
+        <option value="review">Needs verification</option>
+        <option value="new">New in last 7 days</option>
+      </select>
+      <select id="sort">
+        <option value="newest">Newest listing</option>
+        <option value="priceLow">Price: low to high</option>
+        <option value="priceHigh">Price: high to low</option>
+        <option value="acreage">Most acreage</option>
+        <option value="distance">Closest to Disney</option>
+      </select>
+    </section>
+
+    <section class="criteria">
+      <strong>Target:</strong>
+      Main residence 3+ bed / 2+ bath + office/den, plus a separate 2+ bed / 2+ bath residence.
+      Because listing feeds do not always identify secondary dwellings, this site intentionally includes promising acreage
+      homes for manual verification.
+    </section>
+
+    <section id="homes" class="grid"></section>
+
+    <div id="empty" class="empty" hidden>
+      No properties match the current filters.
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">Automatically refreshed by GitHub Actions. Verify listing details, zoning, permits, travel time and secondary dwelling configuration before relying on a match.</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
