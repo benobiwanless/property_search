@@ -1,0 +1,12 @@
+{
+  "updatedAt": null,
+  "search": {
+    "center": "Walt Disney World Resort",
+    "radiusMiles": 50,
+    "maxPrice": 1000000,
+    "minAcres": 1,
+    "minTotalBeds": 5,
+    "minTotalBaths": 4
+  },
+  "homes": []
+}
